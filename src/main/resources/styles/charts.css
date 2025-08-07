@@ -1,0 +1,322 @@
+/* ==========================================
+   CHARTS & GRAPHS STYLES
+   ========================================== */
+
+/* Base chart container */
+.chart-container {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 5, 0, 0, 2);
+}
+
+/* Area Chart Styles */
+#area-chart, .area-chart {
+    -fx-background-color: #fdfdfd;
+    -fx-border-color: transparent;
+}
+
+#area-chart .chart-plot-background, .area-chart .chart-plot-background {
+    -fx-background-color: #f7f7f7;
+    -fx-border-color: transparent;
+}
+
+/* Chart axes */
+#area-chart .axis, .area-chart .axis {
+    -fx-tick-label-fill: #333;
+    -fx-label-fill: #555;
+    -fx-tick-length: 5;
+    -fx-font-size: 12px;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+/* Axis tick labels */
+#area-chart .axis .tick-label, .area-chart .axis .tick-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+    -fx-rotate: 45;
+}
+
+/* Axis titles */
+#area-chart .axis .axis-label, .area-chart .axis .axis-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #444444;
+}
+
+/* Focus series (green) */
+.focus-series .chart-series-area-fill {
+    -fx-fill: RGBA(26, 186, 72, 0.3);
+}
+
+.focus-series .chart-series-area-line,
+.focus-series-line {
+    -fx-stroke: #1ABA48;
+    -fx-stroke-width: 3px;
+}
+
+.focus-series .chart-legend-item-symbol {
+    -fx-background-color: #1ABA48, white;
+}
+
+.default-color0.chart-area-symbol {
+    -fx-background-color: #1ABA48, white;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 8px;
+    -fx-pref-height: 8px;
+}
+
+/* Break series (blue) */
+.break-series .chart-series-area-fill {
+    -fx-fill: RGBA(0, 171, 204, 0.3);
+}
+
+.break-series .chart-series-area-line,
+.break-series-line {
+    -fx-stroke: #00ABCC;
+    -fx-stroke-width: 3px;
+}
+
+.break-series .chart-legend-item-symbol {
+    -fx-background-color: #00ABCC, white;
+}
+
+.default-color1.chart-area-symbol {
+    -fx-background-color: #00ABCC, white;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 8px;
+    -fx-pref-height: 8px;
+}
+
+/* Chart legend */
+.chart-legend {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 10 0 0 0;
+}
+
+#area-chart .chart-legend-item, .area-chart .chart-legend-item {
+    -fx-font-size: 14px;
+    -fx-padding: 0 15 0 0;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+/* Chart title */
+.chart-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #192750;
+    -fx-padding: 0 0 15 0;
+}
+
+/* Line Chart Styles */
+.line-chart {
+    -fx-background-color: #fdfdfd;
+    -fx-create-symbols: true;
+}
+
+.line-chart .chart-series-line {
+    -fx-stroke-width: 2px;
+}
+
+.line-chart .chart-line-symbol {
+    -fx-background-color: white;
+    -fx-background-radius: 50%;
+    -fx-border-radius: 50%;
+    -fx-border-width: 2px;
+    -fx-pref-width: 8px;
+    -fx-pref-height: 8px;
+}
+
+/* Bar Chart Styles */
+.bar-chart {
+    -fx-background-color: #fdfdfd;
+    -fx-border-color: transparent;
+}
+
+.bar-chart .chart-plot-background {
+    -fx-background-color: #f7f7f7;
+    -fx-border-color: transparent;
+}
+
+.bar-chart .axis {
+    -fx-tick-label-fill: #333;
+    -fx-label-fill: #555;
+    -fx-tick-length: 5;
+    -fx-font-size: 12px;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+.bar-chart .axis .tick-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+}
+
+.bar-chart .axis .axis-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #444444;
+}
+
+/* Focus bar styling */
+.focus-bar, .bar-chart .default-color0.chart-bar {
+    -fx-background-color: #1ABA48;
+    -fx-border-radius: 4px 4px 0 0;
+    -fx-background-radius: 4px 4px 0 0;
+}
+
+.focus-bar:hover, .bar-chart .default-color0.chart-bar:hover {
+    -fx-background-color: #16A040;
+    -fx-opacity: 0.9;
+}
+
+/* Break bar styling */
+.break-bar, .bar-chart .default-color1.chart-bar {
+    -fx-background-color: #00ABCC;
+    -fx-border-radius: 4px 4px 0 0;
+    -fx-background-radius: 4px 4px 0 0;
+}
+
+.break-bar:hover, .bar-chart .default-color1.chart-bar:hover {
+    -fx-background-color: #0095B3;
+    -fx-opacity: 0.9;
+}
+
+/* Bar chart legend */
+.bar-chart .chart-legend {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 10 0 0 0;
+}
+
+.bar-chart .chart-legend-item {
+    -fx-font-size: 14px;
+    -fx-padding: 0 15 0 0;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+/* Pie Chart Styles */
+.pie-chart {
+    -fx-background-color: #fdfdfd;
+    -fx-border-color: transparent;
+}
+
+.pie-chart .default-color0.chart-pie {
+    -fx-pie-color: #FB5442;
+}
+
+.pie-chart .default-color1.chart-pie {
+    -fx-pie-color: #00ABCC;
+}
+
+.pie-chart .default-color2.chart-pie {
+    -fx-pie-color: #1ABA48;
+}
+
+.pie-chart .default-color3.chart-pie {
+    -fx-pie-color: #FEC8C2;
+}
+
+.pie-chart .chart-pie-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.pie-chart .chart-pie-label-line {
+    -fx-stroke: #666666;
+    -fx-stroke-width: 1px;
+}
+
+/* Chart hover effects */
+.chart-series-area-line:hover {
+    -fx-stroke-width: 4px;
+}
+
+.chart-bar:hover {
+    -fx-opacity: 0.8;
+}
+
+.chart-pie:hover {
+    -fx-opacity: 0.9;
+}
+
+/* Chart animations */
+.chart-animated {
+    -fx-animated: true;
+}
+
+/* Chart grid lines */
+.chart-horizontal-grid-lines,
+.chart-vertical-grid-lines {
+    -fx-stroke: rgba(0, 0, 0, 0.1);
+    -fx-stroke-width: 1px;
+    -fx-stroke-dash-array: 2 5;
+}
+
+/* Chart zero line */
+.chart-horizontal-zero-line,
+.chart-vertical-zero-line {
+    -fx-stroke: rgba(0, 0, 0, 0.3);
+    -fx-stroke-width: 1px;
+}
+
+/* Custom data point styles */
+.data-point-high {
+    -fx-background-color: #1ABA48;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 10px;
+    -fx-pref-height: 10px;
+}
+
+.data-point-medium {
+    -fx-background-color: #FEC057;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 8px;
+    -fx-pref-height: 8px;
+}
+
+.data-point-low {
+    -fx-background-color: #FB5442;
+    -fx-background-radius: 50%;
+    -fx-pref-width: 6px;
+    -fx-pref-height: 6px;
+}
+
+/* Chart tooltip */
+.chart-tooltip {
+    -fx-background-color: rgba(0, 0, 0, 0.8);
+    -fx-background-radius: 6px;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-padding: 8 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 0, 2);
+}
+
+/* Chart loading state */
+.chart-loading {
+    -fx-background-color: #f8f9fa;
+    -fx-alignment: CENTER;
+}
+
+.chart-loading-text {
+    -fx-font-size: 16px;
+    -fx-text-fill: #666666;
+    -fx-font-style: italic;
+}
+
+/* Chart no-data state */
+.chart-no-data {
+    -fx-background-color: #f8f9fa;
+    -fx-alignment: CENTER;
+    -fx-padding: 40;
+}
+
+.chart-no-data-text {
+    -fx-font-size: 16px;
+    -fx-text-fill: #999999;
+    -fx-font-style: italic;
+}

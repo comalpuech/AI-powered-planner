@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="500" prefWidth="400" style="-fx-background-color: white;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pomodoro.controller.ProjectCreationController">
+
+    <!-- Top: Header -->
+    <top>
+        <Label alignment="CENTER" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-padding: 20;" text="Create New Project" textFill="#192750" BorderPane.alignment="CENTER">
+         <graphic>
+              <ImageView fitHeight="50.0" fitWidth="50.0" translateX="-15.0">
+                  <Image url="@../../../img/pen-duotone.png" />
+              </ImageView>
+         </graphic>
+         <font>
+            <Font name="Hiragino Sans W6" size="22.0" />
+         </font></Label>
+    </top>
+
+    <!-- Center: Form -->
+    <center>
+        <VBox spacing="15" style="-fx-padding: 20;">
+
+            <!-- Project Title -->
+            <Label text="Project Title" textFill="#494949">
+            <font>
+               <Font name="Hiragino Sans W6" size="14.0" />
+            </font></Label>
+            <TextField fx:id="projectTitleField" promptText="Enter project title" style="-fx-background-color: #f8f9fa; -fx-background-radius: 10px;">
+            <font>
+               <Font size="14.0" />
+            </font>
+            <VBox.margin>
+               <Insets bottom="10.0" />
+            </VBox.margin></TextField>
+
+            <!-- Project Description -->
+            <Label text="Description (Optional)" textFill="#494949">
+            <font>
+               <Font name="Hiragino Sans W6" size="14.0" />
+            </font></Label>
+            <TextArea fx:id="projectDescriptionField" maxHeight="80" prefRowCount="3" promptText="Enter description" style="-fx-background-color: #f8f9fa; -fx-background-radius: 10px; -fx-border-color: #e0e0e0; -fx-border-radius: 8;">
+            <font>
+               <Font size="14.0" />
+            </font>
+            <VBox.margin>
+               <Insets bottom="10.0" />
+            </VBox.margin></TextArea>
+
+            <!-- Color Selection -->
+            <Label text="Choose a Color" textFill="#494949">
+            <font>
+               <Font name="Hiragino Sans W6" size="14.0" />
+            </font></Label>
+            <HBox spacing="10">
+                <Circle fx:id="color1" fill="#FF6B6B" onMouseClicked="#selectColor" radius="15" userData="#FF6B6B" />
+                <Circle fx:id="color2" fill="#4ECDC4" onMouseClicked="#selectColor" radius="15" userData="#4ECDC4" />
+                <Circle fx:id="color3" fill="#45B7D1" onMouseClicked="#selectColor" radius="15" userData="#45B7D1" />
+                <Circle fx:id="color4" fill="#96CEB4" onMouseClicked="#selectColor" radius="15" userData="#96CEB4" />
+            </HBox>
+
+            <Label fx:id="selectedColorLabel" text="Selected: #FF6B6B" textFill="#494949" />
+
+            <!-- Validation Message -->
+            <Label fx:id="validationMessage" style="-fx-text-fill: red; -fx-background-color: pink;" visible="false" />
+
+        </VBox>
+    </center>
+
+    <!-- Bottom: Buttons -->
+    <bottom>
+        <HBox alignment="CENTER" spacing="15" style="-fx-padding: 20;" BorderPane.alignment="CENTER">
+            <Button onAction="#handleCancel" prefHeight="35.0" prefWidth="125.0" style="-fx-background-color: #f8f9fa; -fx-background-radius: 10; -fx-text-fill: #666; -fx-border-color: #ccc; -fx-border-radius: 10;" text="Cancel">
+            <font>
+               <Font name="Hiragino Sans W5" size="16.0" />
+            </font></Button>
+            <Button fx:id="createProjectButton" onAction="#createProject" prefHeight="35.0" prefWidth="125.0" style="-fx-background-color: #192750; -fx-text-fill: white; -fx-background-radius: 10; -fx-border-radius: 10;" text="Create">
+            <font>
+               <Font name="Hiragino Sans W7" size="16.0" />
+            </font></Button>
+         <BorderPane.margin>
+            <Insets bottom="10.0" top="-10.0" />
+         </BorderPane.margin>
+        </HBox>
+    </bottom>
+
+</BorderPane>

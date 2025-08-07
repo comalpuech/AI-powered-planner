@@ -1,0 +1,227 @@
+/* ==========================================
+                BUTTON STYLES
+   ========================================== */
+
+/* Base button styles */
+.btn {
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-border-width: 0;
+    -fx-background-insets: 0;
+}
+
+/* Primary button */
+.primary-button, .btn-primary {
+    -fx-background-color: #FB5442;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 22px;
+    -fx-padding: 10 25 10 25;
+}
+
+.primary-button:hover, .btn-primary:hover {
+    -fx-background-color: #FF0C0C;
+}
+
+.primary-button:pressed, .btn-primary:pressed {
+    -fx-background-color: #E04030;
+}
+
+/* Secondary button */
+.btn-secondary {
+    -fx-background-color: #192750;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 22px;
+    -fx-padding: 10 25 10 25;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #1c274c;
+}
+
+/* Outline button */
+.btn-outline {
+    -fx-background-color: transparent;
+    -fx-border-color: #FB5442;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-text-fill: #FB5442;
+    -fx-font-size: 22px;
+    -fx-padding: 8 23 8 23; /* Slightly less padding to account for border */
+}
+
+.btn-outline:hover {
+    -fx-background-color: #FB5442;
+    -fx-text-fill: white;
+}
+
+/* Ghost button */
+.btn-ghost {
+    -fx-background-color: transparent;
+    -fx-text-fill: #FB5442;
+    -fx-font-size: 22px;
+    -fx-padding: 10 25 10 25;
+}
+
+.btn-ghost:hover {
+    -fx-text-fill: #FF0C0C;
+    -fx-background-color: rgba(251, 84, 66, 0.1);
+}
+
+/* Small buttons */
+.btn-small {
+    -fx-font-size: 16px;
+    -fx-padding: 8 16 8 16;
+}
+
+/* Large buttons */
+.btn-large {
+    -fx-font-size: 24px;
+    -fx-padding: 12 30 12 30;
+}
+
+/* Sidebar buttons */
+.sidebar-button {
+    -fx-background-color: none;
+    -fx-text-fill: #192750;
+    -fx-font-size: 20px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+    -fx-padding: 10;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #F3F3F3;
+}
+
+.sidebar-button.active {
+    -fx-background-color: #FB5442;
+    -fx-text-fill: #FFFFFF;
+}
+
+.sidebar-button.active:hover {
+    -fx-background-color: #FF0C0C;
+}
+
+/* Home navigation buttons */
+.home-logout-button {
+    -fx-background-color: #FB5442;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 22px;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+    -fx-padding: 10 25 10 25;
+}
+
+.home-logout-button:hover {
+    -fx-background-color: #FF0C0C;
+}
+
+.home-login-button {
+    -fx-background-color: none;
+    -fx-text-fill: #fb5442;
+    -fx-font-size: 22px;
+    -fx-font-family: "Hiragino Sans W6";
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.home-login-button:hover {
+    -fx-text-fill: #8B93A7;
+}
+
+.home-signup-button {
+    -fx-background-color: #FB5442;
+    -fx-background-radius: 5px;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 22px;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+    -fx-padding: 10 25 10 25;
+}
+
+.home-signup-button:hover {
+    -fx-background-color: #FF0C0C;
+}
+
+/* Statistics timeframe buttons */
+.stats-timeframe-button {
+    -fx-padding: 5 15 5 15;
+    -fx-background-color: #F3F3F3;
+    -fx-font-size: 20px;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-text-fill: #192750;
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.stats-timeframe-button:hover {
+    -fx-background-color: #E4EFFF;
+    -fx-font-weight: bold;
+    -fx-font-size: 22px;
+}
+
+.stats-timeframe-button-selected {
+    -fx-background-color: #FB5442;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 22px;
+}
+
+.stats-timeframe-button-selected:hover {
+    -fx-background-color: #FF0C0C;
+}
+
+/* Special button shapes */
+#today-btn {
+    -fx-background-radius: 10 0 0 10;
+}
+
+#month-btn {
+    -fx-background-radius: 0 10 10 0;
+}
+
+/* Logo button */
+.logo-button {
+    -fx-background-color: none;
+    -fx-stroke: #000000;
+    -fx-stroke-width: 1;
+    -fx-fill: transparent;
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.logo-button:hover .logo-icon {
+    -fx-stroke: #8B93A7;
+    -fx-fill: #8B93A7;
+}
+
+/* Icon buttons */
+.icon-button {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+    -fx-padding: 8;
+}
+
+.icon-button:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.05);
+    -fx-background-radius: 50%;
+}
+
+/* Disabled buttons */
+.btn:disabled, .primary-button:disabled, .sidebar-button:disabled {
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
+
+.btn:disabled:hover, .primary-button:disabled:hover {
+    -fx-background-color: inherit;
+}

@@ -1,0 +1,244 @@
+/* ==========================================
+        FORM CONTROLS & INPUT STYLES
+   ========================================== */
+
+/* Text fields */
+.text-field, .text-area, .password-field {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-text-fill: #333333;
+}
+
+.text-field:focused, .text-area:focused, .password-field:focused {
+    -fx-border-color: #1c274c;
+    -fx-background-color: #F3F3F3;
+}
+
+.text-field:hover, .text-area:hover, .password-field:hover {
+    -fx-border-color: #cccccc;
+}
+
+/* Text area specific */
+.text-area {
+    -fx-padding: 8 12 8 12;
+}
+
+.text-area .content {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane .content {
+    -fx-background-color: transparent;
+}
+
+/* Form labels */
+.form-label {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+    -fx-padding: 0 0 5 0;
+}
+
+/* Required field indicator */
+.required::after {
+    -fx-text-fill: #FF0C0C;
+}
+
+/* Validation styles */
+.field-error {
+    -fx-border-color: #FF0C0C !important;
+    -fx-background-color: #fff5f5 !important;
+}
+
+.field-success {
+    -fx-border-color: #1ABA48 !important;
+    -fx-background-color: #f0fff4 !important;
+}
+
+/* Sliders */
+.slider {
+    -fx-pref-height: 30px;
+    -fx-padding: 0;
+}
+
+.slider .track {
+    -fx-background-color: #FEC8C2;
+    -fx-background-insets: 0;
+    -fx-background-radius: 6;
+    -fx-pref-height: 4px;
+}
+
+.slider .thumb {
+    -fx-background-color: #FB5442;
+    -fx-pref-width: 20px;
+    -fx-pref-height: 20px;
+    -fx-background-radius: 100%;
+    -fx-padding: 6px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 4, 0.3, 0, 1);
+}
+
+.slider:focused .thumb {
+    -fx-background-color: #FF164C;
+}
+
+.slider:hover .thumb {
+    -fx-background-color: #FF0C0C;
+}
+
+/* Combo boxes */
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+.combo-box:focused {
+    -fx-border-color: #1c274c;
+    -fx-background-color: #F3F3F3;
+}
+
+.combo-box .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.combo-box .arrow {
+    -fx-background-color: #666666;
+}
+
+/* Date picker */
+.date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 8 12;
+    -fx-font-size: 14px;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+.date-picker:focused {
+    -fx-border-color: #1c274c;
+    -fx-background-color: #F3F3F3;
+}
+
+.date-picker .arrow-button {
+    -fx-background-color: transparent;
+}
+
+/* Checkboxes */
+.check-box {
+    -fx-font-size: 14px;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-text-fill: #333333;
+}
+
+.check-box .box {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+    -fx-padding: 2;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #FB5442;
+    -fx-border-color: #FB5442;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+.check-box:hover .box {
+    -fx-border-color: #FB5442;
+}
+
+/* Radio buttons */
+.radio-button {
+    -fx-font-size: 14px;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-text-fill: #333333;
+}
+
+.radio-button .radio {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 50%;
+    -fx-background-radius: 50%;
+}
+
+.radio-button:selected .radio {
+    -fx-background-color: #FB5442;
+    -fx-border-color: #FB5442;
+}
+
+.radio-button:selected .dot {
+    -fx-background-color: white;
+}
+
+.radio-button:hover .radio {
+    -fx-border-color: #FB5442;
+}
+
+/* Form containers */
+.form-container {
+    -fx-padding: 20;
+    -fx-spacing: 15;
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+
+.form-group {
+    -fx-spacing: 5;
+}
+
+.form-row {
+    -fx-spacing: 15;
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* Field hints */
+.field-hint {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+    -fx-padding: 2 0 0 0;
+}
+
+/* Progress indicators */
+.progress-bar {
+    -fx-pref-height: 8px;
+    -fx-background-radius: 4px;
+}
+
+.progress-bar .bar {
+    -fx-background-color: #FB5442;
+    -fx-background-radius: 4px;
+}
+
+.progress-bar .track {
+    -fx-background-color: #FEC8C2;
+    -fx-background-radius: 4px;
+}

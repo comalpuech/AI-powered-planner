@@ -1,0 +1,384 @@
+/* ==========================================
+            MODAL & DIALOG STYLES
+   ========================================== */
+
+/* Modal overlay background */
+.modal-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Modal container */
+.modal-container {
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+    -fx-border-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 5);
+    -fx-padding: 40;
+    -fx-spacing: 30;
+    -fx-alignment: CENTER;
+    -fx-max-width: 600px;
+    -fx-pref-width: 600px;
+}
+
+/* Modal header */
+.modal-header {
+    -fx-alignment: CENTER;
+    -fx-spacing: 10;
+}
+
+.modal-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1c274c;
+    -fx-font-family: "Andale Mono";
+}
+
+.modal-subtitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: #666;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+    -fx-max-width: 500px;
+    -fx-font-family: "Andale Mono";
+}
+
+/* Modal body */
+.modal-body {
+    -fx-spacing: 20;
+    -fx-alignment: CENTER;
+}
+
+/* Modal footer */
+.modal-footer {
+    -fx-alignment: CENTER;
+    -fx-spacing: 15;
+}
+
+/* Project Setup Modal Styles */
+.project-setup-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.6);
+}
+
+.project-setup-content {
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 5);
+    -fx-padding: 40;
+    -fx-spacing: 30;
+    -fx-alignment: CENTER;
+    -fx-max-width: 600px;
+    -fx-pref-width: 600px;
+}
+
+/* Project slots */
+.project-slot {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 15px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-radius: 15px;
+    -fx-border-width: 2px;
+    -fx-padding: 30;
+    -fx-pref-width: 150px;
+    -fx-pref-height: 180px;
+    -fx-alignment: CENTER;
+    -fx-spacing: 15;
+}
+
+.project-slot:hover {
+    -fx-background-color: #e8f4fd;
+    -fx-cursor: hand;
+}
+
+.project-slot-filled {
+    -fx-background-color: #f0f8ff;
+}
+
+.project-slot-filled:hover {
+    -fx-background-color: #e6f3ff;
+}
+
+.project-slot-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+    -fx-font-family: "Andale Mono";
+}
+
+.project-slot-description {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+    -fx-max-width: 120px;
+    -fx-font-family: "Andale Mono";
+}
+
+.project-color-bar {
+    -fx-width: 80px;
+    -fx-height: 8px;
+    -fx-arc-width: 4px;
+    -fx-arc-height: 4px;
+}
+
+/* Project Creation Modal */
+.project-creation-modal {
+    -fx-background-color: white;
+    -fx-padding: 30px;
+    -fx-spacing: 20px;
+    -fx-alignment: CENTER;
+}
+
+.project-form-group {
+    -fx-spacing: 5px;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.project-form-label {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #333;
+}
+
+.project-form-field {
+    -fx-pref-width: 300px;
+    -fx-font-size: 14px;
+    -fx-padding: 8px;
+}
+
+.project-color-selector {
+    -fx-spacing: 10px;
+    -fx-alignment: CENTER;
+}
+
+.project-color-circle {
+    -fx-background-radius: 50%;
+    -fx-border-radius: 50%;
+    -fx-pref-width: 30px;
+    -fx-pref-height: 30px;
+    -fx-cursor: hand;
+}
+
+.project-color-circle-selected {
+    -fx-border-width: 3px;
+    -fx-border-color: #333;
+}
+
+/* Login Modal Styles */
+.login-modal {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-padding: 30px;
+    -fx-spacing: 20px;
+    -fx-alignment: CENTER;
+    -fx-max-width: 400px;
+    -fx-pref-width: 400px;
+}
+
+.login-form-field {
+    -fx-pref-width: 280px;
+    -fx-font-size: 14px;
+    -fx-padding: 8px 12px;
+}
+
+.login-form-field:focused {
+    -fx-border-color: #1c274c;
+    -fx-border-radius: 5px;
+    -fx-background-color: #F3F3F3;
+}
+
+/* Signup Modal Styles */
+.signup-modal {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-padding: 30px;
+    -fx-spacing: 20px;
+    -fx-alignment: CENTER;
+    -fx-max-width: 400px;
+    -fx-pref-width: 400px;
+}
+
+/* Timer Settings Modal */
+.timer-settings-overlay {
+    -fx-background-color: rgba(0, 0, 0, 0.5);
+}
+
+.timer-settings-modal {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-padding: 25px;
+    -fx-spacing: 20px;
+    -fx-alignment: CENTER;
+    -fx-max-width: 350px;
+    -fx-pref-width: 350px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 15, 0, 0, 3);
+}
+
+/* Confirmation Dialog */
+.confirmation-dialog {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 25px;
+    -fx-spacing: 20px;
+    -fx-alignment: CENTER;
+    -fx-max-width: 350px;
+}
+
+.confirmation-message {
+    -fx-font-size: 16px;
+    -fx-text-fill: #333;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+}
+
+.confirmation-buttons {
+    -fx-spacing: 15px;
+    -fx-alignment: CENTER;
+}
+
+/* Alert Dialog */
+.alert-dialog {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 25px;
+    -fx-spacing: 15px;
+    -fx-alignment: CENTER;
+}
+
+.alert-icon {
+    -fx-font-size: 48px;
+    -fx-alignment: CENTER;
+}
+
+.alert-icon-error {
+    -fx-text-fill: #FF0C0C;
+}
+
+.alert-icon-warning {
+    -fx-text-fill: #FEC057;
+}
+
+.alert-icon-info {
+    -fx-text-fill: #00ABCC;
+}
+
+.alert-icon-success {
+    -fx-text-fill: #1ABA48;
+}
+
+.alert-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+.alert-message {
+    -fx-font-size: 14px;
+    -fx-text-fill: #666;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+    -fx-max-width: 300px;
+}
+
+/* Progress Dialog */
+.progress-dialog {
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-padding: 30px;
+    -fx-spacing: 20px;
+    -fx-alignment: CENTER;
+    -fx-min-width: 300px;
+}
+
+.progress-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+.progress-message {
+    -fx-font-size: 14px;
+    -fx-text-fill: #666;
+}
+
+.progress-bar-container {
+    -fx-pref-width: 250px;
+    -fx-pref-height: 8px;
+}
+
+/* Tooltip styles */
+.tooltip {
+    -fx-background-color: rgba(0, 0, 0, 0.8);
+    -fx-background-radius: 6px;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-padding: 8px 12px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 4, 0, 0, 2);
+}
+
+/* Context menu */
+.context-menu {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 10, 0, 0, 3);
+}
+
+.context-menu .menu-item {
+    -fx-padding: 8px 16px;
+    -fx-font-size: 14px;
+}
+
+.context-menu .menu-item:hover {
+    -fx-background-color: #f0f0f0;
+}
+
+.context-menu .separator {
+    -fx-background-color: #e0e0e0;
+    -fx-pref-height: 1px;
+}
+
+/* Animation classes */
+.fade-in {
+    -fx-opacity: 0;
+}
+
+.fade-out {
+    -fx-opacity: 1;
+}
+
+/* Modal close button */
+.modal-close-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #666;
+    -fx-font-size: 20px;
+    -fx-cursor: hand;
+    -fx-padding: 5px;
+    -fx-background-radius: 50%;
+}
+
+.modal-close-button:hover {
+    -fx-background-color: #f0f0f0;
+    -fx-text-fill: #333;
+}
+
+/* Modal backdrop click prevention */
+.modal-content {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 5);
+}
+
+/* Draggable modal header */
+.modal-header-draggable {
+    -fx-cursor: move;
+}
+
+/* Resizable modal corners */
+.modal-resize-corner {
+    -fx-cursor: se-resize;
+    -fx-background-color: #ccc;
+    -fx-pref-width: 15px;
+    -fx-pref-height: 15px;
+}

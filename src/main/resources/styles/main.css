@@ -1,0 +1,13 @@
+/* ==========================================
+                MAIN CSS FILE
+   ========================================== */
+
+@import url("variables.css");
+@import url("global.css");
+@import url("buttons.css");
+@import url("forms.css");
+@import url("layout.css");
+@import url("charts.css");
+@import url("tables.css");
+@import url("modals.css");
+@import url("timer.css");

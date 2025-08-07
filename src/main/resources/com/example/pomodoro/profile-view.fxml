@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import io.github.palexdev.materialfx.controls.MFXButton?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.pomodoro.controller.ProfileController"
+      alignment="CENTER"
+      spacing="20"
+      style="-fx-background-color: #F5F5F5; -fx-padding: 40;">
+
+    <Label text="👤 Profile"
+           style="-fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #3f51b5;" />
+
+    <VBox spacing="15" alignment="CENTER_LEFT" style="-fx-background-color: white; -fx-padding: 25; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 4);">
+        <HBox spacing="10">
+            <Label text="Name:" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #333;" />
+            <Label fx:id="nameLabel" text="John Doe" style="-fx-font-size: 16px; -fx-text-fill: #555;" />
+        </HBox>
+
+        <HBox spacing="10">
+            <Label text="Email:" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #333;" />
+            <Label fx:id="emailLabel" text="john@example.com" style="-fx-font-size: 16px; -fx-text-fill: #555;" />
+        </HBox>
+    </VBox>
+
+    <MFXButton text="Edit Profile"
+               style="-fx-font-size: 14px;"
+               prefWidth="150" />
+</VBox>

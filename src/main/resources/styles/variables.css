@@ -1,0 +1,63 @@
+/* ==========================================
+        CSS VARIABLES & COLORS
+        For reference and consistency
+   ========================================== */
+
+/*
+COLOR PALETTE:
+Primary Red: #FB5442
+Primary Red Hover: #FF0C0C
+Primary Red Light: #FEC8C2
+Secondary Blue: #192750
+Secondary Blue Dark: #1c274c
+Background Light: #F3F3F3
+Background Lighter: #f8f9fa
+Background White: #fdfdfd
+Background Blue Light: #E4EFFF
+Background Blue Lighter: #e8f4fd
+Background Blue Lightest: #f0f8ff
+Text Dark: #333333
+Text Medium: #494949
+Text Light: #666666
+Border Light: #e0e0e0
+Border Lighter: #cccccc
+
+CHART COLORS:
+Focus Green: #1ABA48
+Focus Green Light: RGBA(26, 186, 72, 0.3)
+Break Blue: #00ABCC
+Break Blue Light: RGBA(0, 171, 204, 0.3)
+
+FONTS:
+Primary: "Hiragino Sans W5"
+Bold: "Hiragino Sans W6"
+Extra Bold: "Hiragino Sans W8"
+Mono: "Andale Mono"
+
+FONT SIZES:
+Large: 28px
+Title: 22px
+Subtitle: 20px
+Body: 16px
+Small: 14px
+Extra Small: 12px
+
+SPACING:
+Tiny: 5px
+Small: 10px
+Medium: 15px
+Large: 20px
+Extra Large: 25px
+Huge: 30px
+
+BORDER RADIUS:
+Small: 5px
+Medium: 10px
+Large: 15px
+Round: 100%
+
+SHADOWS:
+Light: dropshadow(gaussian, rgba(0,0,0,0.1), 2, 0.2, 0, 1)
+Medium: dropshadow(gaussian, rgba(0,0,0,0.25), 4, 0.3, 0, 1)
+Heavy: dropshadow(gaussian, rgba(0,0,0,0.3), 20, 0, 0, 5)
+*/

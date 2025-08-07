@@ -1,0 +1,349 @@
+/* ==========================================
+       TIMER & POMODORO SPECIFIC STYLES
+   ========================================== */
+
+/* Timer container */
+.timer-container {
+    -fx-background-color: white;
+    -fx-background-radius: 20px;
+    -fx-padding: 40px;
+    -fx-spacing: 30px;
+    -fx-alignment: CENTER;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+
+/* Timer display */
+.timer-display {
+    -fx-font-size: 72px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #192750;
+    -fx-font-family: "Andale Mono";
+    -fx-alignment: CENTER;
+}
+
+.timer-display-focus {
+    -fx-text-fill: #1ABA48;
+}
+
+.timer-display-break {
+    -fx-text-fill: #00ABCC;
+}
+
+/* Timer status */
+.timer-status {
+    -fx-alignment: CENTER;
+    -fx-spacing: 15px;
+}
+
+.timer-status-image {
+    -fx-fit-width: 80px;
+    -fx-fit-height: 80px;
+    -fx-preserve-ratio: true;
+}
+
+.timer-status-label {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #192750;
+    -fx-font-family: "Hiragino Sans W6";
+}
+
+.timer-status-focus {
+    -fx-text-fill: #1ABA48;
+}
+
+.timer-status-break {
+    -fx-text-fill: #00ABCC;
+}
+
+/* Timer controls */
+.timer-controls {
+    -fx-alignment: CENTER;
+    -fx-spacing: 20px;
+}
+
+.timer-control-button {
+    -fx-background-color: transparent;
+    -fx-border-width: 0;
+    -fx-cursor: hand;
+    -fx-padding: 10px;
+    -fx-background-radius: 50%;
+}
+
+.timer-control-button:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.05);
+}
+
+.timer-play-pause-button {
+    -fx-background-color: #FB5442;
+    -fx-background-radius: 50%;
+    -fx-padding: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(251, 84, 66, 0.3), 10, 0, 0, 3);
+}
+
+.timer-play-pause-button:hover {
+    -fx-background-color: #FF0C0C;
+    -fx-effect: dropshadow(gaussian, rgba(255, 12, 12, 0.4), 15, 0, 0, 4);
+}
+
+.timer-play-pause-button:pressed {
+    -fx-background-color: #E04030;
+    -fx-effect: dropshadow(gaussian, rgba(224, 64, 48, 0.2), 5, 0, 0, 1);
+}
+
+/* Timer settings */
+.timer-settings-container {
+    -fx-background-color: white;
+    -fx-background-radius: 15px;
+    -fx-padding: 25px;
+    -fx-spacing: 20px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 3);
+}
+
+.timer-settings-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #192750;
+    -fx-alignment: CENTER;
+}
+
+.timer-setting-group {
+    -fx-spacing: 10px;
+}
+
+.timer-setting-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+.timer-setting-value {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666;
+    -fx-alignment: CENTER;
+}
+
+/* Timer progress circle */
+.timer-progress-circle {
+    -fx-stroke: #FB5442;
+    -fx-stroke-width: 8px;
+    -fx-fill: transparent;
+    -fx-stroke-linecap: round;
+}
+
+.timer-progress-background {
+    -fx-stroke: #FEC8C2;
+    -fx-stroke-width: 8px;
+    -fx-fill: transparent;
+}
+
+/* Timer tip/quote section */
+.timer-tip-container {
+    -fx-background-color: #f8f9fa;
+    -fx-background-radius: 12px;
+    -fx-padding: 20px;
+    -fx-max-width: 400px;
+    -fx-alignment: CENTER;
+}
+
+.timer-tip-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #333;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+    -fx-font-style: italic;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+/* Session counter */
+.session-counter {
+    -fx-alignment: CENTER;
+    -fx-spacing: 10px;
+}
+
+.session-counter-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #666;
+    -fx-font-weight: bold;
+}
+
+.session-counter-dots {
+    -fx-spacing: 8px;
+    -fx-alignment: CENTER;
+}
+
+.session-dot {
+    -fx-background-radius: 50%;
+    -fx-pref-width: 12px;
+    -fx-pref-height: 12px;
+    -fx-background-color: #e0e0e0;
+}
+
+.session-dot-completed {
+    -fx-background-color: #1ABA48;
+}
+
+.session-dot-current {
+    -fx-background-color: #FB5442;
+    -fx-effect: dropshadow(gaussian, rgba(251, 84, 66, 0.5), 4, 0, 0, 0);
+}
+
+/* Timer notifications */
+.timer-notification {
+    -fx-background-color: rgba(0, 0, 0, 0.9);
+    -fx-background-radius: 10px;
+    -fx-padding: 20px;
+    -fx-spacing: 10px;
+    -fx-alignment: CENTER;
+    -fx-max-width: 300px;
+}
+
+.timer-notification-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.timer-notification-message {
+    -fx-font-size: 14px;
+    -fx-text-fill: #ccc;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+}
+
+/* Timer animation states */
+.timer-pulsing {
+    -fx-effect: dropshadow(gaussian, rgba(251, 84, 66, 0.6), 20, 0, 0, 0);
+}
+
+.timer-paused {
+    -fx-opacity: 0.7;
+}
+
+.timer-finished {
+    -fx-effect: dropshadow(gaussian, rgba(26, 186, 72, 0.6), 20, 0, 0, 0);
+}
+
+/* Time picker styles */
+.time-picker {
+    -fx-background-color: white;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px;
+}
+
+.time-picker-spinner {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.time-picker-spinner .increment-arrow-button,
+.time-picker-spinner .decrement-arrow-button {
+    -fx-background-color: #FB5442;
+    -fx-background-radius: 4px;
+    -fx-padding: 2px;
+}
+
+.time-picker-spinner .increment-arrow-button:hover,
+.time-picker-spinner .decrement-arrow-button:hover {
+    -fx-background-color: #FF0C0C;
+}
+
+/* Focus mode styles */
+.focus-mode-container {
+    -fx-background-color: rgba(26, 186, 72, 0.05);
+    -fx-border-color: #1ABA48;
+    -fx-border-width: 2px;
+    -fx-border-radius: 15px;
+    -fx-background-radius: 15px;
+}
+
+.focus-mode-indicator {
+    -fx-background-color: #1ABA48;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 8px;
+    -fx-background-radius: 12px;
+}
+
+/* Break mode styles */
+.break-mode-container {
+    -fx-background-color: rgba(0, 171, 204, 0.05);
+    -fx-border-color: #00ABCC;
+    -fx-border-width: 2px;
+    -fx-border-radius: 15px;
+    -fx-background-radius: 15px;
+}
+
+.break-mode-indicator {
+    -fx-background-color: #00ABCC;
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 8px;
+    -fx-background-radius: 12px;
+}
+
+/* Timer shortcuts */
+.timer-shortcuts {
+    -fx-spacing: 10px;
+    -fx-alignment: CENTER;
+}
+
+.timer-shortcut-button {
+    -fx-background-color: #f0f0f0;
+    -fx-text-fill: #666;
+    -fx-font-size: 12px;
+    -fx-padding: 6px 12px;
+    -fx-background-radius: 20px;
+    -fx-cursor: hand;
+}
+
+.timer-shortcut-button:hover {
+    -fx-background-color: #e0e0e0;
+    -fx-text-fill: #333;
+}
+
+.timer-shortcut-button:pressed {
+    -fx-background-color: #d0d0d0;
+}
+
+/* Responsive timer styles */
+@media (max-width: 768px) {
+    .timer-display {
+        -fx-font-size: 48px;
+    }
+
+    .timer-container {
+        -fx-padding: 20px;
+        -fx-spacing: 20px;
+    }
+}
+
+/* Timer accessibility */
+.timer-high-contrast .timer-display {
+    -fx-text-fill: black;
+    -fx-background-color: white;
+    -fx-border-color: black;
+    -fx-border-width: 2px;
+}
+
+.timer-large-text .timer-display {
+    -fx-font-size: 96px;
+}
+
+/* Timer themes */
+.timer-theme-dark .timer-container {
+    -fx-background-color: #2d2d2d;
+}
+
+.timer-theme-dark .timer-display {
+    -fx-text-fill: white;
+}
+
+.timer-theme-dark .timer-status-label {
+    -fx-text-fill: #ccc;
+}

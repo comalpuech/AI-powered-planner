@@ -1,0 +1,92 @@
+/* ==========================================
+                GLOBAL STYLES
+   ========================================== */
+
+/* Root app styles */
+.root {
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-font-size: 16px;
+    -fx-background-color: #fdfdfd;
+}
+
+/* Text styles */
+.title-text {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1c274c;
+    -fx-font-family: "Andale Mono";
+}
+
+.subtitle-text {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #192750;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+.body-text {
+    -fx-font-size: 16px;
+    -fx-text-fill: #333333;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+.small-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #666666;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+.caption-text {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666666;
+    -fx-font-family: "Hiragino Sans W5";
+}
+
+/* Logo styles */
+.logo {
+    -fx-text-fill: black;
+    -fx-transition: all 0.3s ease;
+}
+
+.logo:hover {
+    -fx-text-fill: #8B93A7;
+}
+
+/* Welcome message */
+.welcome-label {
+    -fx-text-fill: #192750;
+    -fx-font-size: 22px;
+    -fx-font-family: "Hiragino Sans W5";
+    -fx-padding: 0 25 0 0;
+}
+
+/* Error and validation messages */
+.error-label {
+    -fx-text-fill: #FF0C0C;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.success-label {
+    -fx-text-fill: #1ABA48;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* Spacing utilities */
+.spacing-small { -fx-padding: 5; }
+.spacing-medium { -fx-padding: 10; }
+.spacing-large { -fx-padding: 15; }
+.spacing-extra-large { -fx-padding: 20; }
+
+/* Border utilities */
+.border-light { -fx-border-color: #e0e0e0; }
+.border-medium { -fx-border-color: #cccccc; }
+.border-dark { -fx-border-color: #999999; }
+
+/* Background utilities */
+.bg-white { -fx-background-color: white; }
+.bg-light { -fx-background-color: #F3F3F3; }
+.bg-lighter { -fx-background-color: #f8f9fa; }
+.bg-primary { -fx-background-color: #FB5442; }
+.bg-secondary { -fx-background-color: #192750; }
