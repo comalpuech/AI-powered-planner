@@ -1,0 +1,16 @@
+module:com.example.pomodoro
+com.example.pomodoro
+com.example.pomodoro.ai
+com.example.pomodoro.ai.impl
+com.example.pomodoro.config
+com.example.pomodoro.controller
+com.example.pomodoro.dto
+com.example.pomodoro.exception
+com.example.pomodoro.model
+com.example.pomodoro.repository
+com.example.pomodoro.repository.entity
+com.example.pomodoro.repository.impl
+com.example.pomodoro.service
+com.example.pomodoro.service.impl
+com.example.pomodoro.util
+com.example.pomodoro.view
